@@ -6,6 +6,8 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-31
+
 ### Licences made clear
 
 * `LICENSE` now holds CC BY 4.0, the licence of the trail markers and the drawing. It held the MIT text in 0.1.0, which covered only the scripts
