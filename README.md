@@ -43,6 +43,7 @@ The names are settled. The directions are still provisional.
 | Path | What it holds |
 | :-- | :-- |
 | `VERSION` | The repository's version |
+| `licensing/` | Which parts are under which licence, and how to give credit |
 | `CHANGELOG.md` | What changed in each release |
 | `ROADMAP.md` | Planned and possible work |
 | `CONTRIBUTORS.md` | How changes, versions and releases are handled |
@@ -59,6 +60,8 @@ Releases are cut and published with the scripts in `scripts/`, as described in [
 
 ## License
 
-Code is licensed under the [MIT License](LICENSE). Documentation and images are licensed under the [Creative Commons Attribution 4.0 International License](LICENSES/CC-BY-4.0.txt). [`REUSE.toml`](REUSE.toml) records which licence covers which paths.
+The trail markers, the drawing and all other documents are licensed under the [Creative Commons Attribution 4.0 International License](LICENSE). You may copy, change and share them, including commercially, as long as you credit Christopher Steel as their creator and say what you changed.
+
+The release scripts have a different licence. See [Licensing](licensing/README.md).
 
 This document, *uc-trail-markers*, by **Christopher Steel**, with AI assistance from **Claude Opus 5.6 (Anthropic)**, is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).

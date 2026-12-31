@@ -6,6 +6,12 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+### Licences made clear
+
+* `LICENSE` now holds CC BY 4.0, the licence of the trail markers and the drawing. It held the MIT text in 0.1.0, which covered only the scripts
+* The scripts are now under Apache 2.0. Version 0.1.0 of them stays under MIT
+* `licensing/README.md` explains which parts are under which licence, and how to give credit
+
 ## [0.1.0] - 2026-12-31
 
 ### First version

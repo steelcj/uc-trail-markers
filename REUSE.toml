@@ -3,9 +3,9 @@ version = 1
 [[annotations]]
 path = ["scripts/**", "VERSION", ".uc-repo/VERSION", ".gitignore"]
 SPDX-FileCopyrightText = "Christopher Steel"
-SPDX-License-Identifier = "MIT"
+SPDX-License-Identifier = "Apache-2.0"
 
 [[annotations]]
-path = ["lang/**", "README.md", "CHANGELOG.md", "ROADMAP.md", "CONTRIBUTORS.md", ".uc-repo/CHANGELOG.md"]
+path = ["lang/**", "licensing/**", "README.md", "CHANGELOG.md", "ROADMAP.md", "CONTRIBUTORS.md", ".uc-repo/CHANGELOG.md"]
 SPDX-FileCopyrightText = "Christopher Steel"
 SPDX-License-Identifier = "CC-BY-4.0"
