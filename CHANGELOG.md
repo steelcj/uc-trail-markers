@@ -6,6 +6,8 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-31
+
 ### First version
 
 * The nine trail markers for Universal Cake, with proposed directions and questions to ask at each turn
